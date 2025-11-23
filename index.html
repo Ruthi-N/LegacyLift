@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy Lift - COBOL to Python Converter</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .info-section {
+            padding: 30px;
+            background: linear-gradient(to right, #f8f9fa, #e9ecef);
+            border-bottom: 3px solid #667eea;
+        }
+        .info-section h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .feature-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .feature-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        .chat-container {
+            padding: 30px;
+        }
+        #root {
+            height: 600px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+        }
+        .instructions {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin: 20px 30px;
+            border-radius: 5px;
+        }
+        .instructions h3 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        .instructions ul {
+            margin-left: 20px;
+            color: #856404;
+        }
+        .instructions li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🚀 Legacy Lift</h1>
+        <p>AI-Powered COBOL to Python Conversion Agent</p>
+    </div>
+    
+    <div class="container">
+        <div class="info-section">
+            <h2>About Legacy Lift</h2>
+            <p>Legacy Lift uses IBM Watson Orchestrate to intelligently convert legacy COBOL code into modern, maintainable Python code. This AI-powered agent helps organizations modernize their legacy systems efficiently and accurately.</p>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <h3>⚡ Smart Conversion</h3>
+                    <p>Automatically translates COBOL syntax, data structures, and logic into Python equivalents while maintaining business logic</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎯 Context-Aware</h3>
+                    <p>Understands COBOL business logic and preserves functionality in the Python output with proper error handling</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔧 Production-Ready</h3>
+                    <p>Generates clean, readable Python code following modern best practices and PEP 8 standards</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🤖 AI-Powered</h3>
+                    <p>Built on IBM Watson Orchestrate platform with advanced natural language understanding capabilities</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>💡 How to Use Legacy Lift:</h3>
+            <ul>
+                <li><strong>Step 1:</strong> Paste your COBOL code in the chat interface below</li>
+                <li><strong>Step 2:</strong> The agent will analyze the code structure and business logic</li>
+                <li><strong>Step 3:</strong> Receive converted Python code with explanations</li>
+                <li><strong>Step 4:</strong> Ask for modifications, optimizations, or clarifications</li>
+                <li><strong>Step 5:</strong> Copy the final Python code for use in your projects</li>
+            </ul>
+        </div>
+        
+        <div class="chat-container">
+            <h2 style="color: #333; margin-bottom: 15px;">💬 Chat with Legacy Lift Agent</h2>
+            <div id="root"></div>
+        </div>
+    </div>
+
+    <!-- Watson Orchestrate Embed Code -->
+    <script>
+        window.wxOConfiguration = {
+            orchestrationID: "b5cdc509b14c453c89ff80e638b6f51a_ecfe9db3-8723-405f-9646-2f622768bec7",
+            hostURL: "https://jp-tok.watson-orchestrate.cloud.ibm.com",
+            rootElementID: "root",
+            deploymentPlatform: "ibmcloud",
+            crn: "crn:v1:bluemix:public:watsonx-orchestrate:jp-tok:a/b5cdc509b14c453c89ff80e638b6f51a:ecfe9db3-8723-405f-9646-2f622768bec7::",
+            chatOptions: {
+                agentId: "512e5644-aed0-4a0f-aaaf-d69a2b4aefd1",
+            }
+        };
+        setTimeout(function () {
+            const script = document.createElement('script');
+            script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+            script.addEventListener('load', function () {
+                wxoLoader.init();
+            });
+            document.head.appendChild(script);
+        }, 0);
+    </script>
+</body>
+</html>
